@@ -125,34 +125,3 @@ sentiment-analysis/
 └── LICENSE              # License file
 ```
 
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-1. Fork the project
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## Contact
-
-For any questions, suggestions, or collaboration opportunities:
-
-- **GitHub**: [@Harshad-Gore](https://github.com/Harshad-Gore)
-- **Discord**: `raybyte`
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Acknowledgments
-
-- Thanks to the open-source community for the amazing libraries and tools
-- Scikit-learn for machine learning capabilities
-- Flask for the lightweight web framework
-- Bootstrap for the responsive UI components
-
----
-
-⭐ **Star this repo if you find it helpful!**
